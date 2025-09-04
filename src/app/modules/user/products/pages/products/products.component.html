@@ -1,0 +1,9 @@
+<section>
+    <div class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6">
+        @for (Product of Products; track $index) {
+            <div class="product">
+                <img [src]="Product.imageCover" class="w-full" alt="">
+            </div>
+        }
+    </div>
+</section>

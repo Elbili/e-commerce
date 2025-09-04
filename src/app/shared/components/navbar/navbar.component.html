@@ -1,0 +1,27 @@
+<nav class="bg-light">
+    <div class="flex  max-w-screen-xl m-auto justify-between md:flex-nowrap flex-wrap p-4">
+        <div class="logo">
+            <a routerLink="/">
+                <img src="images/freshcart-logo.svg" class="w-full" alt="" srcset="">
+            </a>
+        </div>
+        <button (click)="ToggleMobile()" class="md:hidden cursor-pointer">
+            <i class="fa-solid fa-bars text-[20px]"></i>
+        </button>
+        <div [class.hidden]="!isMobileOpen"
+         class= "links backdrop-blur-md bg-white/30 border md:mt-0 mt-2 border-white/20 rounded-2xl shadow-lg px-8 flex flex-wrap flex-col  justify-between items-cente w-full  md:border-none md:shadow-none md:bg-none md:rounded-none md:backdrop-blur-none md:flex-row">
+            <ul class="flex gap-3.5  flex-col md:flex-row">
+                <li><a routerLink="/home" routerLinkActive="text-main" class="hover:text-main">Home</a></li>
+                <li><a routerLink="/products" routerLinkActive="text-main" class="hover:text-main">Products</a></li>
+                <li><a routerLink="/categories" routerLinkActive="text-main" class="hover:text-main">Categories </a></li>
+                <li><a routerLink="/brands" routerLinkActive="text-main" class="hover:text-main">Brands</a></li>
+                <li><a routerLink="/cart" routerLinkActive="text-main" class="hover:text-main">Cart</a></li>
+            </ul>
+            <ul class="flex gap-3.5 flex-col md:flex-row">
+                <li><a routerLink="/login" routerLinkActive="text-main" class="hover:text-main">Login</a></li>
+                <li><a routerLink="/register" routerLinkActive="text-main" class="hover:text-main">Register</a></li>
+                <li><a routerLink="/logout" routerLinkActive="text-main" class="hover:text-main">LogOut</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
